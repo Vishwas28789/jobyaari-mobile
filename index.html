@@ -1,0 +1,915 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="theme-color" content="#1e5ae8" />
+  <title>JobYaari | Government Jobs Made Easy</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+
+<body>
+
+<!-- APP CONTAINER -->
+<div class="app-container">
+
+<!-- NOTIFICATION BANNER -->
+<div class="notification-banner">
+  <i class="fas fa-bell"></i>
+  <span>🎉 New: UPSC CSE 2025 notification out! <strong>Apply Now →</strong></span>
+  <button class="close-banner"><i class="fas fa-times"></i></button>
+</div>
+
+<!-- BACK BUTTON (for non-home screens) -->
+<button class="back-btn" id="backBtn">
+  <i class="fas fa-arrow-left"></i>
+</button>
+
+<!-- MAIN SCREENS WRAPPER -->
+<main class="screen screen-home active-screen">
+
+<!-- HEADER / HERO -->
+<header class="hero">
+  <div class="hero-top">
+    <div class="logo">
+      <i class="fas fa-briefcase"></i>
+      <span>JobYaari</span>
+    </div>
+    <div class="header-actions">
+      <button class="icon-btn notification-btn"><i class="fas fa-bell"></i><span class="badge">3</span></button>
+      <button class="icon-btn profile-btn"><i class="fas fa-user-circle"></i></button>
+    </div>
+  </div>
+  
+  <h1>Find Your Dream Government Job</h1>
+  <p>Search from 10,000+ latest jobs, exams, results &amp; admit cards</p>
+  <p class="hero-tagline-strong">Don&#39;t just prepare, get <span>selected</span> with JobYaari.</p>
+</header>
+
+<!-- STATS COUNTER -->
+<section class="stats-counter">
+  <div class="stat-item">
+    <i class="fas fa-briefcase"></i>
+    <div class="stat-number" data-target="10000">10K+</div>
+    <div class="stat-label">Jobs</div>
+  </div>
+  <div class="stat-item">
+    <i class="fas fa-users"></i>
+    <div class="stat-number" data-target="500000">5L+</div>
+    <div class="stat-label">Users</div>
+  </div>
+  <div class="stat-item">
+    <i class="fas fa-building"></i>
+    <div class="stat-number" data-target="500">500+</div>
+    <div class="stat-label">Companies</div>
+  </div>
+  <div class="stat-item">
+    <i class="fas fa-trophy"></i>
+    <div class="stat-number" data-target="25000">25K+</div>
+    <div class="stat-label">Selected</div>
+  </div>
+</section>
+
+<!-- QUICK CATEGORIES (Exam Type Filters) -->
+<section class="chips">
+  <span data-sector="ssc"><i class="fas fa-landmark"></i> SSC</span>
+  <span data-sector="railway"><i class="fas fa-train"></i> Railway</span>
+  <span data-sector="teaching"><i class="fas fa-chalkboard-teacher"></i> Teaching</span>
+  <span data-sector="police"><i class="fas fa-shield-alt"></i> Police</span>
+  <span data-sector="banking"><i class="fas fa-university"></i> Banking</span>
+  <span data-sector="nursing"><i class="fas fa-heartbeat"></i> Nursing</span>
+</section>
+
+<!-- PRIMARY CTA -->
+<section class="cta">
+  <button class="green"><i class="fas fa-fire"></i> Latest Jobs</button>
+  <button class="orange"><i class="fas fa-id-card"></i> Admit Cards</button>
+</section>
+
+<!-- FEATURE CARDS -->
+<section class="grid">
+  <div class="card blue">
+    <i class="fas fa-train"></i>
+    <span>RRB Group D</span>
+    <small>Last Date: 15 Jan</small>
+  </div>
+  <div class="card purple">
+    <i class="fas fa-shield-alt"></i>
+    <span>UP Home Guard</span>
+    <small>Last Date: 20 Jan</small>
+  </div>
+  <div class="card teal">
+    <i class="fas fa-user-shield"></i>
+    <span>SSC GD Constable</span>
+    <small>Last Date: 25 Jan</small>
+  </div>
+  <div class="card pink">
+    <i class="fas fa-user-secret"></i>
+    <span>IB MTS Form</span>
+    <small>Last Date: 30 Jan</small>
+  </div>
+</section>
+
+<!-- UPCOMING EXAMS CALENDAR -->
+<section class="exam-calendar">
+  <div class="section-header">
+    <h2><i class="fas fa-calendar-alt"></i> Upcoming Exams</h2>
+    <a href="#" class="view-all">View All <i class="fas fa-chevron-right"></i></a>
+  </div>
+  <div class="exam-timeline">
+    <div class="exam-item">
+      <div class="exam-date">
+        <span class="day">15</span>
+        <span class="month">JAN</span>
+      </div>
+      <div class="exam-info">
+        <h4>SSC CGL Tier 1</h4>
+        <p><i class="fas fa-map-marker-alt"></i> All India</p>
+      </div>
+      <button class="remind-btn"><i class="fas fa-bell"></i></button>
+    </div>
+    <div class="exam-item">
+      <div class="exam-date">
+        <span class="day">22</span>
+        <span class="month">JAN</span>
+      </div>
+      <div class="exam-info">
+        <h4>RRB NTPC CBT 2</h4>
+        <p><i class="fas fa-map-marker-alt"></i> All India</p>
+      </div>
+      <button class="remind-btn"><i class="fas fa-bell"></i></button>
+    </div>
+    <div class="exam-item">
+      <div class="exam-date">
+        <span class="day">05</span>
+        <span class="month">FEB</span>
+      </div>
+      <div class="exam-info">
+        <h4>UPSC CSE Prelims</h4>
+        <p><i class="fas fa-map-marker-alt"></i> All India</p>
+      </div>
+      <button class="remind-btn active"><i class="fas fa-bell"></i></button>
+    </div>
+    <div class="exam-item extra">
+      <div class="exam-date">
+        <span class="day">12</span>
+        <span class="month">FEB</span>
+      </div>
+      <div class="exam-info">
+        <h4>Bank PO Prelims</h4>
+        <p><i class="fas fa-map-marker-alt"></i> Major Cities</p>
+      </div>
+      <button class="remind-btn"><i class="fas fa-bell"></i></button>
+    </div>
+    <div class="exam-item extra">
+      <div class="exam-date">
+        <span class="day">28</span>
+        <span class="month">FEB</span>
+      </div>
+      <div class="exam-info">
+        <h4>State Police Constable</h4>
+        <p><i class="fas fa-map-marker-alt"></i> Selected States</p>
+      </div>
+      <button class="remind-btn"><i class="fas fa-bell"></i></button>
+    </div>
+  </div>
+</section>
+
+<!-- RESULTS / ADMIT / JOBS -->
+<section class="three-columns">
+
+  <div class="column pink">
+    <div class="column-header">
+      <i class="fas fa-clipboard-check"></i>
+      <h3>Results</h3>
+    </div>
+    <ul>
+      <li><i class="fas fa-circle"></i> UPSC IAS 2024 Result</li>
+      <li><i class="fas fa-circle"></i> SSC CGL Tier 1</li>
+      <li><i class="fas fa-circle"></i> RRB NTPC Result</li>
+      <li><i class="fas fa-circle"></i> GATE 2025 Score</li>
+    </ul>
+    <a href="#" class="column-link">View All <i class="fas fa-arrow-right"></i></a>
+  </div>
+
+  <div class="column blue" id="admitCardsSection">
+    <div class="column-header">
+      <i class="fas fa-id-badge"></i>
+      <h3>Admit Cards</h3>
+    </div>
+    <ul>
+      <li><i class="fas fa-circle"></i> CRPF Tradesman</li>
+      <li><i class="fas fa-circle"></i> UGC NET June</li>
+      <li><i class="fas fa-circle"></i> SSC CGL 2025</li>
+      <li><i class="fas fa-circle"></i> NDA 1 2025</li>
+    </ul>
+    <a href="#" class="column-link">View All <i class="fas fa-arrow-right"></i></a>
+  </div>
+
+  <div class="column red">
+    <div class="column-header">
+      <i class="fas fa-briefcase"></i>
+      <h3>Latest Jobs</h3>
+    </div>
+    <ul>
+      <li><i class="fas fa-circle"></i> Bihar Group D</li>
+      <li><i class="fas fa-circle"></i> Railway RPF</li>
+      <li><i class="fas fa-circle"></i> ISRO Recruitment</li>
+      <li><i class="fas fa-circle"></i> DRDO Apprentice</li>
+    </ul>
+    <a href="#" class="column-link">View All <i class="fas fa-arrow-right"></i></a>
+  </div>
+
+</section>
+
+<!-- TOP RECRUITERS -->
+<section class="top-recruiters">
+  <div class="section-header">
+    <h2><i class="fas fa-building"></i> Top Recruiters</h2>
+  </div>
+  <div class="recruiters-scroll">
+    <div class="recruiter-logo">
+      <i class="fas fa-landmark"></i>
+      <span>UPSC</span>
+    </div>
+    <div class="recruiter-logo">
+      <i class="fas fa-train"></i>
+      <span>Railways</span>
+    </div>
+    <div class="recruiter-logo">
+      <i class="fas fa-university"></i>
+      <span>SBI</span>
+    </div>
+    <div class="recruiter-logo">
+      <i class="fas fa-shield-alt"></i>
+      <span>DRDO</span>
+    </div>
+    <div class="recruiter-logo">
+      <i class="fas fa-rocket"></i>
+      <span>ISRO</span>
+    </div>
+    <div class="recruiter-logo">
+      <i class="fas fa-balance-scale"></i>
+      <span>SSC</span>
+    </div>
+  </div>
+</section>
+
+<!-- HOT JOBS -->
+<section class="hot" id="latestJobsSection">
+  <div class="section-header">
+    <h2><i class="fas fa-fire-alt"></i> Hot Jobs This Week</h2>
+    <a href="#" class="view-all">View All <i class="fas fa-chevron-right"></i></a>
+  </div>
+
+  <div class="job-card" data-job-id="home-1" data-sector="research teaching" data-level="graduate">
+    <div class="job-logo"><i class="fas fa-flask"></i></div>
+    <div class="job-details">
+      <h4>Project Assistant</h4>
+      <p class="company"><i class="fas fa-building"></i> IISc Bangalore</p>
+      <p class="salary"><i class="fas fa-rupee-sign"></i> ₹75,000/month</p>
+    </div>
+    <div class="job-meta">
+      <span class="job-tag urgent">Urgent</span>
+      <button class="save-btn"><i class="far fa-bookmark"></i></button>
+    </div>
+  </div>
+
+  <div class="job-card" data-job-id="home-2" data-sector="research railway" data-level="postgraduate">
+    <div class="job-logo"><i class="fas fa-microscope"></i></div>
+    <div class="job-details">
+      <h4>Research Associate</h4>
+      <p class="company"><i class="fas fa-building"></i> IIT Roorkee</p>
+      <p class="salary"><i class="fas fa-rupee-sign"></i> ₹60,000/month</p>
+    </div>
+    <div class="job-meta">
+      <span class="job-tag new">New</span>
+      <button class="save-btn"><i class="far fa-bookmark"></i></button>
+    </div>
+  </div>
+
+  <div class="job-card" data-job-id="home-3" data-sector="engineering ssc" data-level="engineering">
+    <div class="job-logo"><i class="fas fa-atom"></i></div>
+    <div class="job-details">
+      <h4>Scientist B</h4>
+      <p class="company"><i class="fas fa-building"></i> BARC Mumbai</p>
+      <p class="salary"><i class="fas fa-rupee-sign"></i> ₹80,000/month</p>
+    </div>
+    <div class="job-meta">
+      <span class="job-tag hot">🔥 Hot</span>
+      <button class="save-btn active"><i class="fas fa-bookmark"></i></button>
+    </div>
+  </div>
+</section>
+
+<!-- CATEGORY GRID -->
+<section class="category-grid" id="categorySection">
+  <div class="section-header">
+    <h2><i class="fas fa-th-large"></i> Choose Your Category</h2>
+  </div>
+  <div class="icons">
+    <span data-level="10th"><i class="fas fa-graduation-cap"></i><small>10th</small></span>
+    <span data-level="12th"><i class="fas fa-user-graduate"></i><small>12th</small></span>
+    <span data-level="iti"><i class="fas fa-tools"></i><small>ITI</small></span>
+    <span data-level="engineering"><i class="fas fa-cogs"></i><small>Engineering</small></span>
+    <span data-level="medical"><i class="fas fa-stethoscope"></i><small>Medical</small></span>
+    <span data-level="education"><i class="fas fa-chalkboard"></i><small>Education</small></span>
+    <span data-level="law"><i class="fas fa-gavel"></i><small>Law</small></span>
+    <span data-level="management"><i class="fas fa-chart-line"></i><small>Management</small></span>
+    <span data-level="polytechnic"><i class="fas fa-university"></i><small>Polytechnic</small></span>
+    <span data-level="arts"><i class="fas fa-palette"></i><small>Arts</small></span>
+    <span data-level="science"><i class="fas fa-vial"></i><small>Science</small></span>
+    <span data-level="commerce"><i class="fas fa-coins"></i><small>Commerce</small></span>
+    <span data-level="pharmacy"><i class="fas fa-prescription-bottle-alt"></i><small>Pharmacy</small></span>
+    <span data-level="paramedical"><i class="fas fa-briefcase-medical"></i><small>Paramedical</small></span>
+    <span data-level="veterinary"><i class="fas fa-dog"></i><small>Veterinary</small></span>
+    <span data-level="dental"><i class="fas fa-tooth"></i><small>Dental</small></span>
+    <span data-level="computer"><i class="fas fa-desktop"></i><small>Computer</small></span>
+    <span data-level="agriculture"><i class="fas fa-tractor"></i><small>Agriculture</small></span>
+    <span data-level="architecture"><i class="fas fa-drafting-compass"></i><small>Architecture</small></span>
+    <span data-level="design"><i class="fas fa-pencil-ruler"></i><small>Design</small></span>
+    <span data-level="hotel"><i class="fas fa-hotel"></i><small>Hotel</small></span>
+    <span data-level="mass-communication"><i class="fas fa-bullhorn"></i><small>Mass Comm</small></span>
+    <span data-level="any-degree"><i class="fas fa-user-tie"></i><small>Any Degree</small></span>
+    <span data-level="other"><i class="fas fa-ellipsis-h"></i><small>Other</small></span>
+  </div>
+</section>
+
+<!-- SUCCESS STORIES -->
+<section class="success-stories">
+  <div class="section-header">
+    <h2><i class="fas fa-trophy"></i> Success Stories</h2>
+    <a href="#" class="view-all">View All <i class="fas fa-chevron-right"></i></a>
+  </div>
+  <div class="stories-scroll">
+    <div class="story-card">
+      <div class="story-image">
+        <i class="fas fa-user-circle"></i>
+      </div>
+      <div class="story-content">
+        <h4>Rahul Sharma</h4>
+        <p class="position">IAS Officer, 2024 Batch</p>
+        <p class="quote">"JobYaari helped me stay updated with all notifications. AIR 45!"</p>
+        <div class="story-rating">
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+        </div>
+      </div>
+    </div>
+    <div class="story-card">
+      <div class="story-image">
+        <i class="fas fa-user-circle"></i>
+      </div>
+      <div class="story-content">
+        <h4>Priya Patel</h4>
+        <p class="position">SBI PO, Selected 2024</p>
+        <p class="quote">"Best platform for banking exam updates. Highly recommend!"</p>
+        <div class="story-rating">
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star-half-alt"></i>
+        </div>
+      </div>
+    </div>
+    <div class="story-card">
+      <div class="story-image">
+        <i class="fas fa-user-circle"></i>
+      </div>
+      <div class="story-content">
+        <h4>Amit Kumar</h4>
+        <p class="position">SSC CGL, 2024</p>
+        <p class="quote">"Timely notifications helped me never miss any deadline!"</p>
+        <div class="story-rating">
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY JOBYAARI -->
+<section class="why">
+  <div class="section-header">
+    <h2><i class="fas fa-heart"></i> Why JobYaari?</h2>
+  </div>
+  <div class="why-cards">
+    <div class="why-card">
+      <div class="why-icon"><i class="fas fa-check-circle"></i></div>
+      <h4>Verified Notifications</h4>
+      <p>100% official government sources</p>
+    </div>
+    <div class="why-card">
+      <div class="why-icon"><i class="fas fa-mobile-alt"></i></div>
+      <h4>Student Friendly</h4>
+      <p>Easy to use mobile experience</p>
+    </div>
+    <div class="why-card">
+      <div class="why-icon"><i class="fas fa-bolt"></i></div>
+      <h4>Fast Updates</h4>
+      <p>Get notified within minutes</p>
+    </div>
+    <div class="why-card">
+      <div class="why-icon"><i class="fas fa-bell"></i></div>
+      <h4>Smart Alerts</h4>
+      <p>Never miss a deadline</p>
+    </div>
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section class="newsletter">
+  <div class="newsletter-content">
+    <i class="fas fa-envelope-open-text"></i>
+    <h3>Get Job Alerts on WhatsApp</h3>
+    <p>Subscribe to receive latest job updates directly!</p>
+    <div class="newsletter-form">
+      <input type="tel" placeholder="Enter WhatsApp Number" />
+      <button><i class="fas fa-paper-plane"></i> Subscribe</button>
+    </div>
+  </div>
+</section>
+
+<!-- BLOG / JOBTALK -->
+<section class="blog">
+  <div class="section-header">
+    <h2><i class="fas fa-newspaper"></i> Latest from JobTalk</h2>
+    <a href="#" class="view-all">View All <i class="fas fa-chevron-right"></i></a>
+  </div>
+  <div class="blog-card">
+    <div class="blog-image"><i class="fas fa-robot"></i></div>
+    <div class="blog-content">
+      <span class="blog-tag">Trending</span>
+      <h4>AI in Government Hiring</h4>
+      <p class="blog-meta"><i class="far fa-clock"></i> 5 min read</p>
+    </div>
+  </div>
+  <div class="blog-card">
+    <div class="blog-image"><i class="fas fa-laptop-code"></i></div>
+    <div class="blog-content">
+      <span class="blog-tag">Skills</span>
+      <h4>Top Skills for 2025</h4>
+      <p class="blog-meta"><i class="far fa-clock"></i> 3 min read</p>
+    </div>
+  </div>
+  <div class="blog-card">
+    <div class="blog-image"><i class="fas fa-file-alt"></i></div>
+    <div class="blog-content">
+      <span class="blog-tag">Tips</span>
+      <h4>Resume Writing Guide</h4>
+      <p class="blog-meta"><i class="far fa-clock"></i> 7 min read</p>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq">
+  <div class="section-header">
+    <h2><i class="fas fa-question-circle"></i> FAQs</h2>
+  </div>
+  <details>
+    <summary>Is account required to use JobYaari?</summary>
+    <p>No, you can browse freely without creating an account. However, creating an account helps you save jobs and get personalized notifications.</p>
+  </details>
+  <details>
+    <summary>Are all jobs verified and authentic?</summary>
+    <p>Yes, all job notifications are sourced directly from official government websites and verified before posting.</p>
+  </details>
+  <details>
+    <summary>How do I get job alerts?</summary>
+    <p>You can subscribe to our WhatsApp or Telegram channel to get instant job alerts. You can also enable push notifications in the app.</p>
+  </details>
+  <details>
+    <summary>Is JobYaari free to use?</summary>
+    <p>Yes, JobYaari is completely free! We believe in making government job information accessible to everyone.</p>
+  </details>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">
+    <i class="fas fa-briefcase"></i>
+    <span>JobYaari</span>
+  </div>
+  <p>Your trusted partner for government jobs</p>
+  
+  <div class="social">
+    <a href="#" class="social-btn whatsapp"><i class="fab fa-whatsapp"></i></a>
+    <a href="#" class="social-btn telegram"><i class="fab fa-telegram-plane"></i></a>
+    <a href="#" class="social-btn instagram"><i class="fab fa-instagram"></i></a>
+    <a href="#" class="social-btn youtube"><i class="fab fa-youtube"></i></a>
+  </div>
+  
+  <div class="footer-links">
+    <a href="#">About</a>
+    <a href="#">Privacy</a>
+    <a href="#">Terms</a>
+    <a href="#">Contact</a>
+  </div>
+  
+  <p class="copyright">© 2025 JobYaari. Made with ❤️ in India</p>
+</footer>
+
+</main>
+
+<!-- JOBS SCREEN -->
+<main class="screen screen-jobs">
+  <section class="jobs-hero">
+    <div class="section-header">
+      <h2><i class="fas fa-briefcase"></i> Latest Government Jobs</h2>
+    </div>
+    <p class="section-subtitle">Browse hot and trending vacancies across India.</p>
+  </section>
+
+  <section class="hot jobs-listing">
+    <div class="job-card" data-job-id="jobs-1" data-sector="banking" data-level="graduate management">
+      <div class="job-logo"><i class="fas fa-university"></i></div>
+      <div class="job-details">
+        <h4>Probationary Officer</h4>
+        <p class="company"><i class="fas fa-building"></i> State Bank of India</p>
+        <p class="salary"><i class="fas fa-rupee-sign"></i> ₹65,000/month</p>
+      </div>
+      <div class="job-meta">
+        <span class="job-tag new">New</span>
+        <button class="save-btn"><i class="far fa-bookmark"></i></button>
+      </div>
+    </div>
+
+    <div class="job-card" data-job-id="jobs-2" data-sector="ssc law" data-level="graduate">
+      <div class="job-logo"><i class="fas fa-landmark"></i></div>
+      <div class="job-details">
+        <h4>Assistant Section Officer</h4>
+        <p class="company"><i class="fas fa-building"></i> Ministry of Finance</p>
+        <p class="salary"><i class="fas fa-rupee-sign"></i> ₹56,100/month</p>
+      </div>
+      <div class="job-meta">
+        <span class="job-tag hot">🔥 Hot</span>
+        <button class="save-btn"><i class="far fa-bookmark"></i></button>
+      </div>
+    </div>
+
+    <div class="job-card" data-job-id="jobs-3" data-sector="railway police" data-level="10th 12th">
+      <div class="job-logo"><i class="fas fa-train"></i></div>
+      <div class="job-details">
+        <h4>Station Master</h4>
+        <p class="company"><i class="fas fa-building"></i> Indian Railways</p>
+        <p class="salary"><i class="fas fa-rupee-sign"></i> ₹45,000/month</p>
+      </div>
+      <div class="job-meta">
+        <span class="job-tag urgent">Urgent</span>
+        <button class="save-btn"><i class="far fa-bookmark"></i></button>
+      </div>
+    </div>
+
+    <div class="job-card" data-job-id="jobs-4" data-sector="police" data-level="12th">
+      <div class="job-logo"><i class="fas fa-shield-alt"></i></div>
+      <div class="job-details">
+        <h4>Constable</h4>
+        <p class="company"><i class="fas fa-building"></i> State Police</p>
+        <p class="salary"><i class="fas fa-rupee-sign"></i> ₹30,000/month</p>
+      </div>
+      <div class="job-meta">
+        <span class="job-tag urgent">Urgent</span>
+        <button class="save-btn"><i class="far fa-bookmark"></i></button>
+      </div>
+    </div>
+
+    <div class="job-card" data-job-id="jobs-5" data-sector="nursing medical" data-level="medical pharmacy paramedical">
+      <div class="job-logo"><i class="fas fa-heartbeat"></i></div>
+      <div class="job-details">
+        <h4>Staff Nurse</h4>
+        <p class="company"><i class="fas fa-building"></i> Govt Medical College</p>
+        <p class="salary"><i class="fas fa-rupee-sign"></i> ₹40,000/month</p>
+      </div>
+      <div class="job-meta">
+        <span class="job-tag new">New</span>
+        <button class="save-btn"><i class="far fa-bookmark"></i></button>
+      </div>
+    </div>
+
+    <div class="job-card" data-job-id="jobs-6" data-sector="banking management" data-level="graduate management any-degree">
+      <div class="job-logo"><i class="fas fa-rupee-sign"></i></div>
+      <div class="job-details">
+        <h4>Clerk</h4>
+        <p class="company"><i class="fas fa-building"></i> Regional Rural Bank</p>
+        <p class="salary"><i class="fas fa-rupee-sign"></i> ₹28,000/month</p>
+      </div>
+      <div class="job-meta">
+        <span class="job-tag">Popular</span>
+        <button class="save-btn"><i class="far fa-bookmark"></i></button>
+      </div>
+    </div>
+
+    <div class="job-card" data-job-id="jobs-7" data-sector="education" data-level="polytechnic">
+      <div class="job-logo"><i class="fas fa-university"></i></div>
+      <div class="job-details">
+        <h4>Polytechnic Lecturer</h4>
+        <p class="company"><i class="fas fa-building"></i> Govt Polytechnic College</p>
+        <p class="salary"><i class="fas fa-rupee-sign"></i> ₹55,000/month</p>
+      </div>
+      <div class="job-meta">
+        <span class="job-tag new">New</span>
+        <button class="save-btn"><i class="far fa-bookmark"></i></button>
+      </div>
+    </div>
+
+    <div class="job-card" data-job-id="jobs-8" data-sector="education" data-level="arts science commerce any-degree">
+      <div class="job-logo"><i class="fas fa-users"></i></div>
+      <div class="job-details">
+        <h4>Assistant Professor</h4>
+        <p class="company"><i class="fas fa-building"></i> State University</p>
+        <p class="salary"><i class="fas fa-rupee-sign"></i> ₹70,000/month</p>
+      </div>
+      <div class="job-meta">
+        <span class="job-tag hot">🔥 Hot</span>
+        <button class="save-btn"><i class="far fa-bookmark"></i></button>
+      </div>
+    </div>
+
+    <div class="job-card" data-job-id="jobs-9" data-sector="it" data-level="computer any-degree">
+      <div class="job-logo"><i class="fas fa-desktop"></i></div>
+      <div class="job-details">
+        <h4>Computer Operator</h4>
+        <p class="company"><i class="fas fa-building"></i> District Collector Office</p>
+        <p class="salary"><i class="fas fa-rupee-sign"></i> ₹32,000/month</p>
+      </div>
+      <div class="job-meta">
+        <span class="job-tag">Popular</span>
+        <button class="save-btn"><i class="far fa-bookmark"></i></button>
+      </div>
+    </div>
+
+    <div class="job-card" data-job-id="jobs-10" data-sector="agriculture" data-level="agriculture science">
+      <div class="job-logo"><i class="fas fa-tractor"></i></div>
+      <div class="job-details">
+        <h4>Agriculture Officer</h4>
+        <p class="company"><i class="fas fa-building"></i> State Agriculture Dept.</p>
+        <p class="salary"><i class="fas fa-rupee-sign"></i> ₹48,000/month</p>
+      </div>
+      <div class="job-meta">
+        <span class="job-tag new">New</span>
+        <button class="save-btn"><i class="far fa-bookmark"></i></button>
+      </div>
+    </div>
+
+    <div class="job-card" data-job-id="jobs-11" data-sector="health" data-level="pharmacy paramedical">
+      <div class="job-logo"><i class="fas fa-prescription-bottle-alt"></i></div>
+      <div class="job-details">
+        <h4>Pharmacist</h4>
+        <p class="company"><i class="fas fa-building"></i> Govt District Hospital</p>
+        <p class="salary"><i class="fas fa-rupee-sign"></i> ₹38,000/month</p>
+      </div>
+      <div class="job-meta">
+        <span class="job-tag">Popular</span>
+        <button class="save-btn"><i class="far fa-bookmark"></i></button>
+      </div>
+    </div>
+
+    <div class="job-card" data-job-id="jobs-12" data-sector="health" data-level="veterinary">
+      <div class="job-logo"><i class="fas fa-dog"></i></div>
+      <div class="job-details">
+        <h4>Veterinary Officer</h4>
+        <p class="company"><i class="fas fa-building"></i> Animal Husbandry Dept.</p>
+        <p class="salary"><i class="fas fa-rupee-sign"></i> ₹50,000/month</p>
+      </div>
+      <div class="job-meta">
+        <span class="job-tag urgent">Urgent</span>
+        <button class="save-btn"><i class="far fa-bookmark"></i></button>
+      </div>
+    </div>
+
+    <div class="job-card" data-job-id="jobs-13" data-sector="health" data-level="dental">
+      <div class="job-logo"><i class="fas fa-tooth"></i></div>
+      <div class="job-details">
+        <h4>Dental Surgeon</h4>
+        <p class="company"><i class="fas fa-building"></i> Govt Dental College</p>
+        <p class="salary"><i class="fas fa-rupee-sign"></i> ₹65,000/month</p>
+      </div>
+      <div class="job-meta">
+        <span class="job-tag new">New</span>
+        <button class="save-btn"><i class="far fa-bookmark"></i></button>
+      </div>
+    </div>
+
+    <div class="job-card" data-job-id="jobs-14" data-sector="tourism" data-level="hotel any-degree">
+      <div class="job-logo"><i class="fas fa-hotel"></i></div>
+      <div class="job-details">
+        <h4>Hotel Management Trainee</h4>
+        <p class="company"><i class="fas fa-building"></i> State Tourism Corp.</p>
+        <p class="salary"><i class="fas fa-rupee-sign"></i> ₹30,000/month</p>
+      </div>
+      <div class="job-meta">
+        <span class="job-tag">Popular</span>
+        <button class="save-btn"><i class="far fa-bookmark"></i></button>
+      </div>
+    </div>
+
+    <div class="job-card" data-job-id="jobs-15" data-sector="media" data-level="mass-communication any-degree">
+      <div class="job-logo"><i class="fas fa-bullhorn"></i></div>
+      <div class="job-details">
+        <h4>Media Assistant</h4>
+        <p class="company"><i class="fas fa-building"></i> Doordarshan Kendra</p>
+        <p class="salary"><i class="fas fa-rupee-sign"></i> ₹35,000/month</p>
+      </div>
+      <div class="job-meta">
+        <span class="job-tag hot">🔥 Hot</span>
+        <button class="save-btn"><i class="far fa-bookmark"></i></button>
+      </div>
+    </div>
+
+    <div class="job-card" data-job-id="jobs-16" data-sector="other" data-level="other any-degree">
+      <div class="job-logo"><i class="fas fa-ellipsis-h"></i></div>
+      <div class="job-details">
+        <h4>Multi Tasking Staff</h4>
+        <p class="company"><i class="fas fa-building"></i> Central Govt Offices</p>
+        <p class="salary"><i class="fas fa-rupee-sign"></i> ₹25,000/month</p>
+      </div>
+      <div class="job-meta">
+        <span class="job-tag">Popular</span>
+        <button class="save-btn"><i class="far fa-bookmark"></i></button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- SAVED JOBS SCREEN -->
+<main class="screen screen-saved">
+  <section class="saved-list-section">
+    <div class="section-header">
+      <h2><i class="fas fa-bookmark"></i> Saved Jobs</h2>
+    </div>
+    <div class="saved-jobs-list"></div>
+  </section>
+  <section class="empty-state saved-empty">
+    <i class="fas fa-bookmark"></i>
+    <h3>No saved jobs yet</h3>
+    <p>Tap the bookmark icon on any job to save it here.</p>
+    <button class="green empty-browse-jobs"><i class="fas fa-search"></i> Browse Jobs</button>
+  </section>
+</main>
+
+<!-- PROFILE SCREEN -->
+<main class="screen screen-profile">
+  <section class="empty-state profile-empty">
+    <i class="fas fa-user-circle"></i>
+    <h3>Welcome to JobYaari</h3>
+    <p>Create your profile to get personalised job alerts.</p>
+    <button class="orange empty-complete-profile"><i class="fas fa-user-edit"></i> Complete Profile</button>
+  </section>
+  <section class="profile-details">
+    <h3>Your Preferences</h3>
+    <p class="profile-hint">Set your goal exam and location to get better recommendations.</p>
+    <div class="profile-row">
+      <label>Target Exam</label>
+      <select>
+        <option>SSC CGL</option>
+        <option>Railway NTPC</option>
+        <option>Bank PO</option>
+        <option>State PCS</option>
+      </select>
+    </div>
+    <div class="profile-row">
+      <label>Preferred Location</label>
+      <select>
+        <option>All India</option>
+        <option>North India</option>
+        <option>South India</option>
+        <option>Home State</option>
+      </select>
+    </div>
+  </section>
+  <section class="feedback-card">
+    <h3>Feedback</h3>
+    <p class="profile-hint">Tell us what we can improve.</p>
+    <textarea class="feedback-input" placeholder="Type your feedback here..."></textarea>
+    <button class="orange feedback-submit"><i class="fas fa-paper-plane"></i> Submit</button>
+    <p class="feedback-message">Feedback saved successfully</p>
+  </section>
+</main>
+
+<!-- CATEGORIES SCREEN (shortcut for Choose Your Category) -->
+<main class="screen screen-categories">
+  <section class="jobs-hero">
+    <div class="section-header">
+      <h2><i class="fas fa-th-large"></i> Browse by Category</h2>
+    </div>
+    <p class="section-subtitle">Filter jobs based on your education and interest.</p>
+  </section>
+  <section class="category-grid">
+    <div class="icons">
+      <span data-level="10th"><i class="fas fa-graduation-cap"></i><small>10th</small></span>
+      <span data-level="12th"><i class="fas fa-user-graduate"></i><small>12th</small></span>
+      <span data-level="iti"><i class="fas fa-tools"></i><small>ITI</small></span>
+      <span data-level="engineering"><i class="fas fa-cogs"></i><small>Engineering</small></span>
+      <span data-level="medical"><i class="fas fa-stethoscope"></i><small>Medical</small></span>
+      <span data-level="education"><i class="fas fa-chalkboard"></i><small>Education</small></span>
+      <span data-level="law"><i class="fas fa-gavel"></i><small>Law</small></span>
+      <span data-level="management"><i class="fas fa-chart-line"></i><small>Management</small></span>
+      <span data-level="polytechnic"><i class="fas fa-university"></i><small>Polytechnic</small></span>
+      <span data-level="arts"><i class="fas fa-palette"></i><small>Arts</small></span>
+      <span data-level="science"><i class="fas fa-vial"></i><small>Science</small></span>
+      <span data-level="commerce"><i class="fas fa-coins"></i><small>Commerce</small></span>
+      <span data-level="pharmacy"><i class="fas fa-prescription-bottle-alt"></i><small>Pharmacy</small></span>
+      <span data-level="paramedical"><i class="fas fa-briefcase-medical"></i><small>Paramedical</small></span>
+      <span data-level="veterinary"><i class="fas fa-dog"></i><small>Veterinary</small></span>
+      <span data-level="dental"><i class="fas fa-tooth"></i><small>Dental</small></span>
+      <span data-level="computer"><i class="fas fa-desktop"></i><small>Computer</small></span>
+      <span data-level="agriculture"><i class="fas fa-tractor"></i><small>Agriculture</small></span>
+      <span data-level="architecture"><i class="fas fa-drafting-compass"></i><small>Architecture</small></span>
+      <span data-level="design"><i class="fas fa-pencil-ruler"></i><small>Design</small></span>
+      <span data-level="hotel"><i class="fas fa-hotel"></i><small>Hotel</small></span>
+      <span data-level="mass-communication"><i class="fas fa-bullhorn"></i><small>Mass Comm</small></span>
+      <span data-level="any-degree"><i class="fas fa-user-tie"></i><small>Any Degree</small></span>
+      <span data-level="other"><i class="fas fa-ellipsis-h"></i><small>Other</small></span>
+    </div>
+  </section>
+</main>
+
+<!-- SPACER FOR BOTTOM NAV -->
+<div class="bottom-spacer"></div>
+
+</div>
+<!-- END APP CONTAINER -->
+
+<!-- NOTIFICATIONS MODAL -->
+<div class="notifications-overlay"></div>
+<div class="notifications-modal">
+  <div class="notifications-header">
+    <h3>Notifications</h3>
+    <button class="close-notifications"><i class="fas fa-times"></i></button>
+  </div>
+  <ul class="notifications-list">
+    <li>
+      <i class="fas fa-bell"></i>
+      <div>
+        <strong>UPSC CSE 2025 notification released</strong>
+        <span>Tap to view details and apply.</span>
+      </div>
+    </li>
+    <li>
+      <i class="fas fa-id-card"></i>
+      <div>
+        <strong>SSC CGL 2024 Admit Card</strong>
+        <span>Admit card is now available for download.</span>
+      </div>
+    </li>
+    <li>
+      <i class="fas fa-briefcase"></i>
+      <div>
+        <strong>New jobs matching your profile</strong>
+        <span>5 new jobs added today.</span>
+      </div>
+    </li>
+  </ul>
+</div>
+
+<!-- FLOATING WHATSAPP BUTTON -->
+<a href="#" class="whatsapp-float">
+  <i class="fab fa-whatsapp"></i>
+</a>
+
+<!-- BACK TO TOP BUTTON -->
+<button class="back-to-top" id="backToTop">
+  <i class="fas fa-chevron-up"></i>
+</button>
+
+<!-- BOTTOM NAVIGATION -->
+<nav class="bottom-nav">
+  <a href="#" class="nav-item active" data-screen="home">
+    <i class="fas fa-home"></i>
+    <span>Home</span>
+  </a>
+  <a href="#" class="nav-item" data-screen="jobs">
+    <i class="fas fa-briefcase"></i>
+    <span>Jobs</span>
+  </a>
+  <a href="#" class="nav-item nav-center" data-screen="categories">
+    <div class="nav-center-btn">
+      <i class="fas fa-th-large"></i>
+    </div>
+    <span>Categories</span>
+  </a>
+  <a href="#" class="nav-item" data-screen="saved">
+    <i class="fas fa-bookmark"></i>
+    <span>Saved</span>
+  </a>
+  <a href="#" class="nav-item" data-screen="profile">
+    <i class="fas fa-user"></i>
+    <span>Profile</span>
+  </a>
+</nav>
+
+<script src="js/main.js"></script>
+</body>
+</html>
